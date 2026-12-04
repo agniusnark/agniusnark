@@ -13,6 +13,7 @@ Instrukcijų rinkiniai Claude Code asistentui, kuriuos naudoju savo darbe. Galit
 - [**Reklamų peržiūra**](https://github.com/agniusnark/reklamu-perziura): kiekvienai Facebook, Instagram ir Google Ads kampanijai pasako „palik“, „keisk“ ar „stabdyk“.
 - [**SEO patikra**](https://github.com/agniusnark/seo-patikra): randa, kas trukdo jūsų svetainę rasti Google paieškoje ir AI atsakymuose.
 - [**Infografikos**](https://github.com/agniusnark/infografikos): iš skaičių padaro aiškią lietuvišką infografiką su šaltiniu.
+- [**Skaidrės**](https://github.com/agniusnark/skaidres): pagamina pranešėjo skaidres, kurias perskaito ir paskutinė eilė. Prieš rodant skaidres įrankis jas patikrina.
 
 Laisvalaikiu filmuoju laukinę gamtą, „The North Films“.
 
